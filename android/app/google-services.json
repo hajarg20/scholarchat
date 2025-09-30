@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "678954882495",
+    "project_id": "scholarchat-app-60b00",
+    "storage_bucket": "scholarchat-app-60b00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:678954882495:android:63f1ec724fa15ab80efd0a",
+        "android_client_info": {
+          "package_name": "com.example.scholarchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMT8MM_Jeh4Tumjy7HFA5WRosP3zoTeYg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
